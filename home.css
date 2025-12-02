@@ -1,0 +1,20 @@
+body{
+  background-color:  #302C42 ;
+}
+.logo{
+ color: #8176AF;
+}
+.btn-2{
+  background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+
+}
+  .input-glass {
+      @apply w-full px-8 py-5 bg-white/5 backdrop-blur-xl 
+             border border-cyan-400/30 rounded-full 
+             text-cyan-100 text-lg 
+             focus:outline-none focus:border-cyan-300 focus:shadow-lg focus:shadow-cyan-500/50
+             transition-all duration-300;
+    }
+    .input-glass::placeholder {
+      @apply text-cyan-200/60;
+    }
